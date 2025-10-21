@@ -11,3 +11,4 @@ def predict(img):
 
 iface = gr.Interface(fn=predict, inputs="image", outputs="label")
 iface.launch()
+
