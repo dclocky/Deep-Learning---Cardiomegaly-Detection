@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  cardiomegaly:
+    build: .
+    container_name: cardiomegaly-dashboard
+    volumes:
+      - .:/app
+    command: python scripts/train.py
